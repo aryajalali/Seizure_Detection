@@ -1,0 +1,30 @@
+name: mayo
+data_root: data/MAYO/
+sampling_rate: 2500
+split_val_from_source: false
+
+splits:
+  - experiment_id: 1
+    source: [0, 18, 21, 1, 9, 19, 2, 5, 16, 3, 4, 23]
+    valid: [6, 8]
+    target: [14, 17, 20]
+  - experiment_id: 2
+    source: [0, 18, 21, 1, 9, 19, 2, 5, 16, 14, 17, 20]
+    valid: [3, 4, 23]
+    target: [6, 8]
+  - experiment_id: 3
+    source: [0, 18, 21, 1, 9, 19, 6, 8, 14, 17, 20]
+    valid: [2, 5, 16]
+    target: [3, 4, 23]
+  - experiment_id: 4
+    source: [0, 18, 21, 3, 4, 23, 6, 8, 14, 17, 20]
+    valid: [1, 9, 19]
+    target: [2, 5, 16]
+  - experiment_id: 5
+    source: [2, 5, 16, 3, 4, 23, 6, 8, 14, 17, 20]
+    valid: [0, 18, 21]
+    target: [1, 9, 19]
+  - experiment_id: 6
+    source: [1, 9, 19, 2, 5, 16, 3, 4, 23, 6, 8]
+    valid: [14, 17, 20]
+    target: [0, 18, 21]

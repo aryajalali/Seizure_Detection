@@ -1,0 +1,30 @@
+# Data
+data/
+
+# Model outputs
+checkpoints/
+results/
+
+# Hydra outputs
+outputs/
+multirun/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store

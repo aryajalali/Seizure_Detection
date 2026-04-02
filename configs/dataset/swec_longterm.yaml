@@ -1,0 +1,47 @@
+name: swec_longterm
+data_root: data/SWEC/
+sampling_rate: 256
+split_val_from_source: true
+
+patients: [3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 16, 18]
+
+splits:
+  - experiment_id: 1
+    source: [5, 6, 7, 8, 9, 10, 12, 13, 14, 16, 18, 4]
+    target: [3]
+  - experiment_id: 2
+    source: [3, 6, 7, 8, 9, 10, 12, 13, 14, 16, 18, 5]
+    target: [4]
+  - experiment_id: 3
+    source: [3, 4, 7, 8, 9, 10, 12, 13, 14, 16, 18, 6]
+    target: [5]
+  - experiment_id: 4
+    source: [3, 4, 5, 8, 9, 10, 12, 13, 14, 16, 18, 7]
+    target: [6]
+  - experiment_id: 5
+    source: [3, 4, 5, 6, 9, 10, 12, 13, 14, 16, 18, 8]
+    target: [7]
+  - experiment_id: 6
+    source: [3, 4, 5, 6, 7, 10, 12, 13, 14, 16, 18, 9]
+    target: [8]
+  - experiment_id: 7
+    source: [3, 4, 5, 6, 7, 8, 12, 13, 14, 16, 18, 10]
+    target: [9]
+  - experiment_id: 8
+    source: [3, 4, 5, 6, 7, 8, 9, 13, 14, 16, 18, 12]
+    target: [10]
+  - experiment_id: 9
+    source: [3, 4, 5, 6, 7, 8, 9, 10, 14, 16, 18, 13]
+    target: [12]
+  - experiment_id: 10
+    source: [3, 4, 5, 6, 7, 8, 9, 10, 12, 16, 18, 14]
+    target: [13]
+  - experiment_id: 11
+    source: [3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 18, 16]
+    target: [14]
+  - experiment_id: 12
+    source: [3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 18]
+    target: [16]
+  - experiment_id: 13
+    source: [4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 16, 3]
+    target: [18]

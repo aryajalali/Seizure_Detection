@@ -1,0 +1,30 @@
+name: fnusa
+data_root: data/FNUSA/
+sampling_rate: 2500
+split_val_from_source: false
+
+splits:
+  - experiment_id: 1
+    source: [1, 5, 2, 12, 3, 4, 6, 7]
+    valid: [8, 10]
+    target: [11, 13]
+  - experiment_id: 2
+    source: [1, 5, 2, 12, 3, 4, 11, 13]
+    valid: [6, 7]
+    target: [8, 10]
+  - experiment_id: 3
+    source: [1, 5, 2, 12, 8, 10, 11, 13]
+    valid: [3, 4]
+    target: [6, 7]
+  - experiment_id: 4
+    source: [1, 5, 6, 7, 8, 10, 11, 13]
+    valid: [2, 12]
+    target: [3, 4]
+  - experiment_id: 5
+    source: [3, 4, 6, 7, 8, 10, 11, 13]
+    valid: [1, 5]
+    target: [2, 12]
+  - experiment_id: 6
+    source: [2, 12, 3, 4, 6, 7, 8, 10]
+    valid: [11, 13]
+    target: [1, 5]

@@ -1,0 +1,9 @@
+# @package _global_
+model:
+  _target_: models.CNN_HW  # This assumes your class is in models/__init__.py or models/cnn.py
+  # name: "CNN_CBAM"
+  F1: 16
+  D: 2
+  compress: "group"
+  compress_ratio: 0.5
+  classes_num: 2

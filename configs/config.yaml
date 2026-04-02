@@ -1,0 +1,38 @@
+defaults:
+  - model: cnn
+  - dataset: swec_longterm
+  - _self_
+  - override hydra/launcher: joblib
+
+# Global configurations
+training:
+  epochs: 1
+  batch_size: 64
+  learning_rate: 4e-4 # 4e-4
+  seed: 22
+
+data:
+  window_size: 2
+  stride: 1
+
+metrics:
+  positive_label: 1
+  zero_division: 0.0
+
+two_step:
+  active: False
+  threshold: 1.5
+  
+checkpoint:
+  enabled: True
+  load: True
+  path: checkpoints/${dataset.name}/
+
+
+device: cuda
+experiment_id: 1
+results_path: results/${dataset.name}/
+
+hydra:
+  launcher:
+    n_jobs: 2  
